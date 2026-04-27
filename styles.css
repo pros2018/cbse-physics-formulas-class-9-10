@@ -1,0 +1,379 @@
+:root {
+  color-scheme: light;
+  --ink: #152033;
+  --muted: #5d6b82;
+  --line: #d9e1eb;
+  --panel: #ffffff;
+  --surface: #f5f7fb;
+  --cyan: #155e75;
+  --blue: #2563eb;
+  --green: #168a52;
+  --amber: #b45309;
+  --red: #dc2626;
+  --shadow: 0 16px 40px rgba(24, 32, 47, 0.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 16px;
+}
+
+.topbar {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  margin: 0 auto 14px;
+  max-width: 1180px;
+}
+
+.eyebrow {
+  color: var(--cyan);
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin: 0 0 3px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(1.55rem, 5vw, 2.35rem);
+  line-height: 1.08;
+  margin-bottom: 0;
+}
+
+.install-button,
+.tab,
+.formula-item {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.install-button {
+  background: var(--cyan);
+  color: #ffffff;
+  font-weight: 700;
+  padding: 10px 14px;
+}
+
+.controls {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1.4fr 0.7fr 1fr;
+  margin: 0 auto 14px;
+  max-width: 1180px;
+  padding: 14px;
+}
+
+label span {
+  color: var(--muted);
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+input,
+select {
+  background: #fbfcff;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  color: var(--ink);
+  min-height: 42px;
+  padding: 0 11px;
+  width: 100%;
+}
+
+.layout {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 330px minmax(0, 1fr);
+  margin: 0 auto;
+  max-width: 1180px;
+}
+
+.formula-list,
+.detail-panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.formula-list {
+  min-height: 620px;
+  overflow: hidden;
+}
+
+.list-header {
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  padding: 14px;
+}
+
+.list-header h2 {
+  font-size: 1rem;
+  margin-bottom: 0;
+}
+
+#formulaCount {
+  background: #e0f2fe;
+  border: 1px solid #bae6fd;
+  border-radius: 999px;
+  color: #075985;
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 4px 10px;
+}
+
+#formulaList {
+  display: grid;
+  gap: 8px;
+  max-height: 566px;
+  overflow: auto;
+  padding: 12px;
+}
+
+.formula-item {
+  background: #ffffff;
+  padding: 11px;
+  text-align: left;
+  width: 100%;
+}
+
+.formula-item.active {
+  background: #eef6ff;
+  border-color: #93c5fd;
+}
+
+.formula-item strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.formula-item span {
+  color: var(--muted);
+  display: block;
+  font-size: 0.82rem;
+  margin-top: 3px;
+}
+
+.detail-panel {
+  min-height: 620px;
+  overflow: hidden;
+}
+
+.tabs {
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 12px 12px 0;
+}
+
+.tab {
+  background: #f8fafc;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  color: var(--muted);
+  min-height: 42px;
+  padding: 0 16px;
+}
+
+.tab.active {
+  background: #ffffff;
+  border-bottom-color: #ffffff;
+  color: var(--cyan);
+  font-weight: 800;
+}
+
+.tab-panel {
+  display: none;
+  padding: 18px;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+.chapter-tag {
+  color: var(--cyan);
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+#formulaName {
+  font-size: clamp(1.35rem, 4vw, 2rem);
+  margin-bottom: 8px;
+}
+
+.formula {
+  background: #eff6ff;
+  border-left: 5px solid var(--blue);
+  border-radius: 8px;
+  color: #1d4ed8;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: clamp(1.25rem, 5vw, 1.8rem);
+  overflow-wrap: anywhere;
+  padding: 14px;
+}
+
+.card-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+}
+
+.card-grid div,
+.reference-summary {
+  background: #fbfcff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+dt {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+dd {
+  line-height: 1.5;
+  margin: 0;
+}
+
+.result-strip {
+  align-items: center;
+  background: #ecfdf5;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding: 12px 14px;
+}
+
+.result-strip span {
+  color: #166534;
+  font-weight: 800;
+}
+
+.result-strip strong {
+  color: #14532d;
+  font-size: 1.2rem;
+  text-align: right;
+}
+
+.slider-controls {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.slider-row {
+  align-items: center;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 130px minmax(0, 1fr) 90px;
+}
+
+.slider-row label {
+  color: var(--muted);
+  font-weight: 800;
+}
+
+input[type="range"] {
+  accent-color: var(--cyan);
+  padding: 0;
+}
+
+.slider-row output {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+canvas {
+  background: #fbfcff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: block;
+  height: auto;
+  max-width: 100%;
+  width: 100%;
+}
+
+.reference-summary {
+  line-height: 1.55;
+  white-space: pre-line;
+}
+
+@media (max-width: 880px) {
+  .app-shell {
+    padding: 12px;
+  }
+
+  .controls,
+  .layout,
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .formula-list {
+    min-height: 0;
+  }
+
+  #formulaList {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(210px, 72vw);
+    max-height: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .detail-panel {
+    min-height: 0;
+  }
+
+  .slider-row {
+    grid-template-columns: 1fr;
+  }
+
+  .slider-row output {
+    text-align: left;
+  }
+}

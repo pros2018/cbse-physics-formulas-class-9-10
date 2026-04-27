@@ -1,0 +1,17 @@
+{
+  "name": "CBSE Physics Formulas",
+  "short_name": "Physics Formulas",
+  "description": "Class 9 and 10 CBSE physics formula reference with visual sliders.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#155e75",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

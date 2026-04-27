@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#155e75" />
+    <title>CBSE Physics Formulas</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Class 9 and 10</p>
+          <h1>CBSE Physics Formulas</h1>
+        </div>
+        <button class="install-button" id="installButton" hidden type="button">Install</button>
+      </header>
+
+      <section class="controls" aria-label="Formula filters">
+        <label>
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="speed, force, lens, power..." />
+        </label>
+        <label>
+          <span>Class</span>
+          <select id="classFilter">
+            <option value="all">All</option>
+            <option value="9">Class 9</option>
+            <option value="10">Class 10</option>
+          </select>
+        </label>
+        <label>
+          <span>Chapter</span>
+          <select id="chapterFilter">
+            <option value="all">All chapters</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="layout">
+        <aside class="formula-list" aria-label="Formula list">
+          <div class="list-header">
+            <h2>Formulas</h2>
+            <span id="formulaCount">0</span>
+          </div>
+          <div id="formulaList"></div>
+        </aside>
+
+        <section class="detail-panel" aria-live="polite">
+          <nav class="tabs" aria-label="Formula views">
+            <button class="tab active" data-tab="reference" type="button">Reference</button>
+            <button class="tab" data-tab="visual" type="button">Visual</button>
+            <button class="tab" data-tab="summary" type="button">Summary</button>
+          </nav>
+
+          <article class="tab-panel active" id="referencePanel">
+            <p class="chapter-tag" id="chapterTag"></p>
+            <h2 id="formulaName"></h2>
+            <p class="formula" id="formulaText"></p>
+            <dl class="card-grid">
+              <div>
+                <dt>Variables</dt>
+                <dd id="variablesText"></dd>
+              </div>
+              <div>
+                <dt>Summary</dt>
+                <dd id="summaryText"></dd>
+              </div>
+              <div>
+                <dt>Justification</dt>
+                <dd id="justificationText"></dd>
+              </div>
+              <div>
+                <dt>Example</dt>
+                <dd id="exampleText"></dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="tab-panel" id="visualPanel">
+            <div class="result-strip">
+              <span>Result</span>
+              <strong id="resultText"></strong>
+            </div>
+            <div id="sliderControls" class="slider-controls"></div>
+            <canvas id="visualCanvas" width="760" height="360" aria-label="Formula visualization"></canvas>
+          </article>
+
+          <article class="tab-panel" id="summaryPanel">
+            <h2>Quick Reference</h2>
+            <div id="referenceSummary" class="reference-summary"></div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
