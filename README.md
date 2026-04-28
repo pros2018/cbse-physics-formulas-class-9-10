@@ -17,18 +17,6 @@ Files for the mobile web app:
 
 When hosted online, students can open the link in Chrome on Android. They can also use "Add to Home screen" to keep it like an app.
 
-## Run Python Desktop Version
-
-```powershell
-python cbse_physics_formula_app.py
-```
-
-If `python` is not available on your system, try:
-
-```powershell
-py cbse_physics_formula_app.py
-```
-
 ## What Is Included
 
 - Class 9 formulas from Motion, Force and Laws of Motion, Gravitation, Work and Energy, and Sound.
